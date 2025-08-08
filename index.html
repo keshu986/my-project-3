@@ -1,0 +1,37 @@
+<!-- HTML File: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Dashboard with CSS Grid Layout and Theme Switching</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <button id="themeToggle">Switch Theme</button>
+  </header>
+  <aside>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Users</a>
+      <a href="#">Settings</a>
+    </nav>
+  </aside>
+  <main>
+    <h2>Welcome to the Dashboard</h2>
+    <p>Here you can view reports, manage users, and configure settings.</p>
+  </main>
+  <footer>
+    &copy; 2025 Admin Dashboard. All rights reserved.
+  </footer>
+
+  <script>
+    const btn = document.getElementById('themeToggle');
+    btn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-theme');
+    });
+  </script>
+</body>
+</html>
